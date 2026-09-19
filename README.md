@@ -4,13 +4,11 @@ An interactive 3D Solar System simulation developed for **CIS2708 – Computer G
 
 The application provides an interactive 3D environment featuring the Sun, eight planets, planetary moons, orbital animation, textured celestial bodies, OpenGL lighting, camera controls and a real-time information HUD.
 
----
-
 ## 🎥 Demo
 
-A demonstration video showcasing the 3D Solar System simulation is available with this project.
+▶️ **[Watch the 3D Solar System Simulation Demo](https://github.com/user-attachments/assets/767d9243-5403-4492-998d-30d3a91b44a1)**
 
----
+The demo showcases the interactive 3D Solar System, including planetary orbits, rotations, moons, Saturn's rings, camera controls, lighting, and the real-time information HUD.
 
 ## ✨ Features
 
